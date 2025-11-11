@@ -19,7 +19,12 @@ body{
   -webkit-font-smoothing:antialiased;
   -moz-osx-font-smoothing:grayscale;
 }
-
+.logo-small {
+  width: 18px;
+  height: 18px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
 .container{
   max-width:var(--max-width);
   margin:0 auto;
@@ -36,12 +41,19 @@ header{
 }
 .nav{display:flex;gap:16px;align-items:center;justify-content:space-between}
 .brand{display:flex;gap:12px;align-items:center;font-weight:700}
-.logo{
-  width:44px;height:44px;
-  background:linear-gradient(135deg,var(--accent),#1bc3e8);
-  border-radius:10px;
-  display:grid;place-items:center;color:white;font-weight:800;
-}
+.Logo{
+  width:65px;height:35px;
+  border-radius:5px;
+  display:grid;place-items:center;
+  font-weight:800;
+  /* fallback: degradado si no hay imagen */
+  background-image: url("images/Logo.png"), linear-gradient(135deg,var(--accent),#1bc3e8);
+  background-size: cover, 100% 100%;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  color: transparent; /* oculta el texto "CS" si hay imagen */
+  text-shadow: none;
+} 
 nav a{
   color:var(--muted);
   text-decoration:none;
