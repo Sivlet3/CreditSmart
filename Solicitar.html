@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CreditSmart - Solicitar Crédito</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">CS</div>
+        <div>
+          <div class="brand-title">CreditSmart</div>
+          <div class="muted">FinTech Solutions S.A.S</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="simulador.html">Simulador</a>
+        <a href="solicitar.html">Solicitar Crédito</a>
+      </nav>
+
+      <div class="actions">
+        <a class="btn" href="solicitar.html">Solicitar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Solicitar Crédito</h2>
+      <p class="small muted">Complete el formulario. En esta actividad el formulario es solo de diseño (no envía datos).</p>
+
+      <form>
+        <h3>Datos personales</h3>
+        <div class="form-grid">
+          <div>
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" type="text" placeholder="Ej: Juan Pérez" />
+          </div>
+          <div>
+            <label for="cedula">Cédula</label>
+            <input id="cedula" type="number" placeholder="Ej: 12345678" />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="correo@ejemplo.com" />
+          </div>
+          <div>
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" type="tel" placeholder="+57 300 123 4567" />
+          </div>
+        </div>
+
+        <h3>Datos del Crédito</h3>
+        <div class="form-grid">
+          <div>
+            <label for="tipo">Tipo de crédito</label>
+            <select id="tipo">
+              <option>Crédito Libre Inversión</option>
+              <option>Crédito Vehículo</option>
+              <option>Crédito Vivienda</option>
+              <option>Crédito Educativo</option>
+              <option>Crédito Empresarial</option>
+            </select>
+          </div>
+          <div>
+            <label for="monto">Monto solicitado</label>
+            <input id="monto" type="number" placeholder="Ej: 10000000" />
+          </div>
+          <div>
+            <label for="plazo">Plazo en meses</label>
+            <select id="plazo">
+              <option>12</option>
+              <option>24</option>
+              <option>36</option>
+              <option>48</option>
+              <option>60</option>
+            </select>
+          </div>
+          <div style="grid-column:1 / -1">
+            <label for="destino">Destino del crédito</label>
+            <textarea id="destino" placeholder="Describa brevemente el destino del dinero"></textarea>
+          </div>
+        </div>
+
+        <h3>Datos Laborales</h3>
+        <div class="form-grid">
+          <div>
+            <label for="empresa">Empresa donde trabaja</label>
+            <input id="empresa" type="text" />
+          </div>
+          <div>
+            <label for="cargo">Cargo</label>
+            <input id="cargo" type="text" />
+          </div>
+          <div>
+            <label for="ingresos">Ingresos mensuales</label>
+            <input id="ingresos" type="number" placeholder="Ej: 2000000" />
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="reset" class="btn secondary">Limpiar Formulario</button>
+          <button type="button" class="btn">Enviar Solicitud</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">CreditSmart • Diseño de Interfaces Web – S20 • FinTech Solutions S.A.S</div>
+  </footer>
+</body>
+</html>

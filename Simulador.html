@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CreditSmart - Simulador de Crédito</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">CS</div>
+        <div>
+          <div class="brand-title">CreditSmart</div>
+          <div class="muted">FinTech Solutions S.A.S</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="simulador.html">Simulador</a>
+        <a href="solicitar.html">Solicitar Crédito</a>
+      </nav>
+
+      <div class="actions">
+        <a class="btn" href="solicitar.html">Solicitar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Simulador de Crédito (Visual)</h2>
+      <p class="small muted">Búsqueda y filtros son visuales (datos estáticos). Seleccione nombre o rango para ver resultados (sin funcionalidad real).</p>
+
+      <div class="filters" aria-hidden="true">
+        <input class="input" placeholder="Buscar por nombre del producto (ej: Vehículo)" />
+        <select>
+          <option>Rango de monto: Todos</option>
+          <option>$500.000 - $5.000.000</option>
+          <option>$5.000.001 - $20.000.000</option>
+          <option>$20.000.001 - $100.000.000</option>
+        </select>
+        <div class="note">Nota: filtros visuales. Los cards abajo muestran las mismas tarjetas del catálogo.</div>
+      </div>
+
+      <div class="grid" style="margin-top:12px">
+        <!-- Muestras estáticas -->
+        <article class="card">
+          <div class="media">
+            <div class="icon">PI</div>
+            <div>
+              <h3 class="product-name">Crédito Libre Inversión</h3>
+              <div class="small">Monto: $1.000.000 - $50.000.000</div>
+            </div>
+          </div>
+          <div class="rate">Tasa: 12.5% anual</div>
+          <div class="actions"><a class="btn" href="solicitar.html">Solicitar</a></div>
+        </article>
+
+        <article class="card">
+          <div class="media">
+            <div class="icon">VH</div>
+            <div>
+              <h3 class="product-name">Crédito Vehículo</h3>
+              <div class="small">Monto: $5.000.000 - $80.000.000</div>
+            </div>
+          </div>
+          <div class="rate">Tasa: 10.2% anual</div>
+          <div class="actions"><a class="btn" href="solicitar.html">Solicitar</a></div>
+        </article>
+
+        <article class="card">
+          <div class="media">
+            <div class="icon">ED</div>
+            <div>
+              <h3 class="product-name">Crédito Educativo</h3>
+              <div class="small">Monto: $500.000 - $40.000.000</div>
+            </div>
+          </div>
+          <div class="rate">Tasa: 9.5% anual</div>
+          <div class="actions"><a class="btn" href="solicitar.html">Solicitar</a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">CreditSmart • Diseño de Interfaces Web – S20 • FinTech Solutions S.A.S</div>
+  </footer>
+</body>
+</html>
